@@ -1,6 +1,5 @@
 - 👋 Hi, I’m @TomaszMaciazek
 - 👀 I’m interested in Programming, good books and history (especially ancient history).
-- 📫 How to reach me : tomasz.maciazek98@gmail.com
 
 I am .NET Developer with over 5 years of commercial experience in developing
 and maintaining web applications using .NET technologies. Proficient in
